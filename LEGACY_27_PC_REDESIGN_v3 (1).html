@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070b12">
+<title>LEGACY 27 | Football Career</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700;800;900&display=swap');
+:root{--bg:#070b12;--panel:#101722;--panel2:#151f2d;--line:#263447;--muted:#91a0b5;--white:#f3f6fb;--lime:#d7ff42;--blue:#4bb9ff;--gold:#e8c36b;--red:#ff647c}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 60% -20%,#1c3851 0,transparent 38%),var(--bg);color:var(--white);font-family:Alexandria,Tahoma,Arial,sans-serif}button,select,input{font:inherit}button{cursor:pointer;color:inherit}.hidden{display:none!important}
+.top{height:68px;display:flex;align-items:center;justify-content:space-between;padding:0 3.2vw;background:#080d15ed;border-bottom:1px solid #263447;position:sticky;top:0;z-index:20;backdrop-filter:blur(14px)}
+.brand{font-size:23px;font-weight:900;letter-spacing:1px}.brand i{font-style:normal;color:var(--lime)}.brand small{font-size:9px;letter-spacing:4px;color:#7f91a7;display:block;margin-top:-4px}
+.topright{display:flex;align-items:center;gap:18px;color:#aebbd0;font-size:11px}.live{color:var(--lime);border:1px solid #61752a;padding:7px 11px;border-radius:4px}
+.app{display:grid;grid-template-columns:236px minmax(0,1fr);min-height:calc(100vh - 68px)}
+.side{background:#090f18;border-left:1px solid var(--line);padding:19px 14px;display:flex;flex-direction:column;gap:20px}
+.clubbox{border:1px solid #314157;background:linear-gradient(145deg,#17283a,#101722);padding:17px;border-radius:9px;text-align:center}.crest{width:62px;height:62px;border:1px solid #53677f;border-radius:18px;display:grid;place-items:center;margin:auto;background:linear-gradient(145deg,#203c55,#101c2a);font-size:29px;font-weight:900;color:var(--lime);clip-path:polygon(10% 0,90% 0,100% 80%,50% 100%,0 80%)}.clubbox h3{margin:10px 0 2px;font-size:15px}.clubbox small{color:var(--muted);font-size:10px}
+.navlabel{font-size:9px;letter-spacing:2px;color:#667b95;padding:0 12px;margin-bottom:5px}.nav button{display:flex;align-items:center;gap:12px;width:100%;text-align:right;background:transparent;border:1px solid transparent;border-radius:6px;padding:12px;color:#9baac0;font-size:12px;margin:3px 0}.nav button span{font-size:16px;width:22px;text-align:center}.nav button.active,.nav button:hover{background:#172638;border-color:#31465f;color:var(--lime)}.sidefoot{margin-top:auto;border-top:1px solid var(--line);padding:14px 8px;color:#71839b;font-size:10px;line-height:2}
+main{padding:25px clamp(15px,3vw,45px) 60px;min-width:0;max-width:1700px;width:100%;margin:auto}
+.kicker{font-size:9px;letter-spacing:3px;color:var(--lime);font-weight:800}.titleline{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:18px}.titleline h1{font-size:clamp(24px,3vw,38px);margin:5px 0 0;font-weight:800}.sub{color:var(--muted);font-size:11px}
+.hero{position:relative;min-height:270px;border:1px solid #31455d;border-radius:12px;overflow:hidden;padding:28px;display:flex;align-items:end;background:linear-gradient(90deg,#07101beF 0%,#0a1725c9 48%,#09111b44 100%),url('https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1800&q=85') center 48%/cover}
+.hero:after{content:"LEGACY";position:absolute;left:2%;top:-28px;font-size:clamp(80px,15vw,190px);font-weight:900;letter-spacing:-9px;color:#ffffff09;pointer-events:none}
+.heroText{position:relative;z-index:1;max-width:650px}.hero h1{font-size:clamp(27px,4vw,48px);line-height:1.25;margin:8px 0}.hero p{color:#b9c7d8;font-size:12px;line-height:2;max-width:570px}.heroActions{display:flex;gap:9px;flex-wrap:wrap;margin-top:19px}
+.btn{border:1px solid #42566f;background:#172538;border-radius:5px;padding:11px 16px;font-size:11px;font-weight:700}.btn.primary{background:var(--lime);color:#101607;border-color:var(--lime)}.btn.blue{background:#163b59;border-color:#28618b}.btn:hover{filter:brightness(1.15);transform:translateY(-1px)}.btn:disabled{opacity:.35;cursor:not-allowed;transform:none}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:15px 0}.metric,.panel{background:linear-gradient(145deg,#121d2b,#0e1621);border:1px solid var(--line);border-radius:8px}.metric{padding:15px}.metric label{color:#8293aa;font-size:10px}.metric strong{display:block;font-size:24px;margin:6px 0 2px}.metric small{color:var(--lime);font-size:9px}
+.cols{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(260px,.8fr);gap:14px}.panel{padding:17px;margin-bottom:14px}.panelhead{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}.panelhead h2{font-size:14px;margin:0}.panelhead small{font-size:9px;color:var(--muted)}
+.fixture{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px;padding:15px;border:1px solid #293b50;border-radius:7px;background:#0b1420}.team{text-align:center;font-size:12px}.team b{display:block;font-size:20px;margin-bottom:4px}.team small{color:var(--muted);font-size:9px}.vs{text-align:center;color:var(--lime);font-size:11px;font-weight:900}.vs strong{display:block;font-size:23px;color:#fff;margin-bottom:4px}
+.listrow{display:flex;justify-content:space-between;align-items:center;padding:11px 2px;border-bottom:1px solid #253448;font-size:10px}.listrow:last-child{border:0}.tag{font-size:9px;padding:5px 8px;border-radius:3px;background:#1d3044;color:#9ccfff}.tag.good{background:#26351b;color:var(--lime)}
+.playergrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}.player{position:relative;overflow:hidden;border:1px solid #34465d;border-radius:7px;padding:12px;background:linear-gradient(155deg,#20364b,#101722);min-height:130px}.player:after{content:"";position:absolute;width:100px;height:100px;border:1px solid #ffffff0c;border-radius:50%;left:-30px;top:35px}.ovr{font-size:24px;font-weight:900;color:var(--lime)}.player b{display:block;font-size:11px;margin-top:8px}.player small{color:#91a3b9;font-size:9px}.position{position:absolute;left:10px;top:12px;color:#91a3b9;font-size:9px}
+.pitch{position:relative;height:340px;border:2px solid #5a9160;border-radius:7px;background:repeating-linear-gradient(0deg,#17472f 0 42px,#195333 42px 84px);overflow:hidden}.pitch:before{content:"";position:absolute;inset:0 0 0 0;border:1px solid #a6d7a566}.pitch:after{content:"";position:absolute;width:115px;height:115px;border:1px solid #a6d7a566;border-radius:50%;left:calc(50% - 57px);top:calc(50% - 57px)}.half{position:absolute;left:50%;top:0;bottom:0;border-left:1px solid #a6d7a566}.spot{position:absolute;width:5px;height:5px;background:#dfffaa;border-radius:50%;left:calc(50% - 2px);top:calc(50% - 2px)}.dot{position:absolute;transform:translate(-50%,-50%);width:29px;height:29px;border-radius:50%;display:grid;place-items:center;background:#d8ff45;color:#14200c;border:2px solid #f5ffd2;font-size:9px;font-weight:900;box-shadow:0 3px 8px #0008}.dot.gk{background:#e9bd56}.pitchnote{font-size:9px;color:var(--muted);margin-top:8px}
+.table{width:100%;border-collapse:collapse;font-size:10px}.table th{text-align:right;color:#8496ad;font-weight:500;padding:9px;border-bottom:1px solid #34445a}.table td{padding:10px 9px;border-bottom:1px solid #202e40}.table tr:first-child td{color:var(--lime)}
+.setup{max-width:1050px;margin:4vh auto}.setupgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.field{display:block;width:100%;background:#0a1320;border:1px solid #34475e;border-radius:5px;color:white;padding:12px;margin-top:9px}.clubs{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin-top:12px}.club{background:#121e2c;border:1px solid #30435a;border-radius:6px;padding:13px;text-align:center}.club.active{border-color:var(--lime);background:#26341c}.club b{display:block;margin:7px 0 2px;font-size:11px}.club small{font-size:9px;color:var(--muted)}
+.tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:13px}.tabs button{background:#111c2a;border:1px solid #304158;padding:8px 12px;border-radius:4px;font-size:10px}.tabs button.active{background:#2a3a20;color:var(--lime);border-color:#78932d}
+.actionrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:13px}.notice{padding:12px;border:1px solid #53682a;background:#1b2918;color:#d7f69a;font-size:10px;border-radius:5px;margin-top:12px;line-height:1.8}
+.matchbox{background:linear-gradient(130deg,#142c42,#0c1725);border:1px solid #31516d;border-radius:8px;padding:25px;text-align:center}.score{font-size:45px;font-weight:900;letter-spacing:4px;margin:10px}
+.roster{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.rostercard{display:flex;gap:10px;align-items:center;background:linear-gradient(145deg,#1b2b3d,#101925);border:1px solid #31465d;border-radius:7px;padding:10px;min-width:0}
+.face{width:52px;height:58px;flex:0 0 52px;border-radius:8px;background:linear-gradient(145deg,#d7b28a,#76533e);display:grid;place-items:center;font-size:29px;border:2px solid #7891a8;overflow:hidden}
+.face.f2{background:linear-gradient(145deg,#b7d0d6,#405e70)}.face.f3{background:linear-gradient(145deg,#caa7a0,#5d3944)}.face.f4{background:linear-gradient(145deg,#e1c68c,#665039)}
+.rosterinfo{min-width:0}.rosterinfo b{display:block;font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.rosterinfo small{display:block;color:#91a3b9;font-size:9px;margin-top:4px}.rating{color:var(--lime);font-weight:900;font-size:15px}
+
+.starterpick{display:flex;align-items:center;gap:9px;padding:8px;border:1px solid #30445b;border-radius:6px;background:#111d2b}
+.starterpick input{width:18px;height:18px;accent-color:#d7ff42}
+.challenge{border:1px solid #30445b;background:#142131;border-radius:7px;padding:13px;margin:8px 0}
+.challenge.done{border-color:#78932d;background:#1d2b1b}
+.reward{color:var(--lime);font-size:10px;font-weight:800}
+.settingsgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.starterpick .rosterinfo{flex:1}
+.restbox{display:flex;align-items:center;justify-content:space-between;gap:12px;background:linear-gradient(120deg,#203b2c,#14251f);border:1px solid #527c51;border-radius:7px;padding:15px;margin:12px 0}.restbox strong{font-size:19px;color:#d9ff80}.restbox small{display:block;color:#b5c9b2;font-size:10px;margin-top:4px}
+@media(max-width:850px){.roster{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.roster{grid-template-columns:1fr}}
+.matchlog{text-align:right;margin-top:14px}.matchlog div{font-size:10px;color:#b7c4d5;padding:8px;border-bottom:1px solid #2a3d52}
+@media(max-width:950px){.app{grid-template-columns:75px 1fr}.side{padding:15px 8px}.clubbox h3,.clubbox small,.navlabel,.nav button em,.sidefoot{display:none}.clubbox{padding:10px 3px}.crest{width:45px;height:45px;font-size:20px}.nav button{justify-content:center;padding:12px 3px}.nav button span{font-size:18px}.cols{grid-template-columns:1fr}.playergrid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:620px){.top{padding:0 13px}.topright{gap:8px;font-size:9px}.app{display:block}.side{position:sticky;top:68px;z-index:10;border:0;border-bottom:1px solid var(--line);padding:5px 8px;display:block}.clubbox{display:none}.nav{display:flex;overflow:auto}.nav button{min-width:48px;margin:0}.nav button em{display:none}.navlabel,.sidefoot{display:none}main{padding:15px 12px}.hero{min-height:250px;padding:18px}.metrics{grid-template-columns:repeat(2,1fr)}.setupgrid{grid-template-columns:1fr}.clubs{grid-template-columns:repeat(2,1fr)}.playergrid{grid-template-columns:repeat(2,1fr)}.fixture{gap:4px}.titleline{align-items:start;flex-direction:column}}
+
+.matchbox .score{font-size:42px;font-weight:900;text-align:center;color:var(--lime);padding:12px}
+.matchlog{display:grid;gap:7px;margin:14px 0}
+.matchlog div{padding:9px 12px;border:1px solid #30445b;border-radius:6px;background:#111d2b}
+</style></head>
+<body>
+<header class="top"><div class="brand">LEGACY <i>27</i><small>FOOTBALL CAREER ENGINE</small></div><div class="topright"><span>الموسم 2026 / 2027</span><span class="live">● LIVE CAREER</span><span id="topclub">لم تبدأ المسيرة</span></div></header>
+<section id="setup" class="setup">
+<div class="hero"><div class="heroText"><div class="kicker">BUILD YOUR LEGACY</div><h1>اصنع تاريخك.<br>اكتب مسيرتك.</h1><p>ابدأ من مقاعد التدريب أو من أرض الملعب. اختر عالمك الكروي وابنِ ناديك موسمًا بعد موسم.</p></div></div>
+<div class="panel" style="margin-top:14px"><div class="titleline"><div><div class="kicker">CAREER CREATION</div><h1>إنشاء مسيرة جديدة</h1><div class="sub">حدد نوع المسيرة والدوري والنادي</div></div></div>
+<div class="setupgrid"><div><label class="sub">نوع المسيرة</label><select id="mode" class="field"><option value="coach">مسيرة مدرب — إدارة كاملة</option><option value="player">مسيرة لاعب — لاعب ثم مدرب</option><option value="create">إنشاء نادي — مالك ومدير</option></select></div><div><label class="sub">الدوري</label><select id="league" class="field"><option value="sa">الدوري السعودي</option><option value="en">الدوري الإنجليزي</option><option value="es">الدوري الإسباني</option><option value="it">الدوري الإيطالي</option><option value="de">الدوري الألماني</option><option value="fr">الدوري الفرنسي</option></select></div></div>
+<div id="customClubWrap" class="hidden" style="margin-top:14px"><label class="sub">اسم ناديك الجديد</label><input id="customClubName" class="field" maxlength="24" placeholder="مثال: صقور الشرقية"></div>
+<div class="panelhead" style="margin-top:22px"><h2 id="clubPickTitle">اختر النادي</h2><small id="clubcount">أندية الدوري</small></div><div id="clubs" class="clubs"></div>
+<div class="actionrow"><button class="btn primary" id="start" disabled>ابدأ المسيرة ←</button></div>
+</div></section>
+<div id="game" class="app hidden">
+<aside class="side"><div class="clubbox"><div class="crest" id="sidecrest">L</div><h3 id="sidename">النادي</h3><small id="sideleague">الدوري</small></div>
+<div class="navlabel">إدارة المسيرة</div><nav class="nav">
+<button class="active" data-page="home"><span>◈</span><em>الرئيسية</em></button>
+<button data-page="squad"><span>♙</span><em>التشكيلة</em></button>
+<button data-page="tactics"><span>⌘</span><em>التكتيك</em></button>
+<button data-page="matches"><span>◉</span><em>مركز المباريات</em></button>
+<button data-page="table"><span>▤</span><em>جدول الدوري</em></button>
+<button data-page="transfers"><span>⇄</span><em>الانتقالات</em></button>
+<button data-page="club"><span>♜</span><em>إدارة النادي</em></button>
+<button data-page="career"><span>★</span><em>مسيرتي</em></button>
+<button data-page="challenges"><span>🏆</span><em>التحديات والجوائز</em></button>
+<button data-page="settings"><span>⚙</span><em>الإعدادات</em></button>
+</nav><div class="sidefoot">LEGACY 27<br>CAREER MODE SYSTEM<br>الإصدار التجريبي</div></aside>
+<main id="content"></main></div>
+<script>
+const leagues={
+sa:{name:'الدوري السعودي',clubs:['الهلال','النصر','الاتحاد','الأهلي','الشباب','الاتفاق','القادسية','التعاون','الفتح','ضمك','الرائد','الخليج']},
+en:{name:'الدوري الإنجليزي',clubs:['مانشستر سيتي','ليفربول','أرسنال','مانشستر يونايتد','تشيلسي','توتنهام','نيوكاسل','أستون فيلا','برايتون','وست هام','إيفرتون','فولهام']},
+es:{name:'الدوري الإسباني',clubs:['ريال مدريد','برشلونة','أتلتيكو مدريد','جيرونا','أتلتيك بلباو','ريال سوسيداد','فياريال','إشبيلية','فالنسيا','بيتيس','خيتافي','أوساسونا']},
+it:{name:'الدوري الإيطالي',clubs:['إنتر','ميلان','يوفنتوس','نابولي','روما','لاتسيو','أتالانتا','فيورنتينا','بولونيا','تورينو','أودينيزي','جنوى']},
+de:{name:'الدوري الألماني',clubs:['بايرن ميونخ','بوروسيا دورتموند','باير ليفركوزن','لايبزيغ','شتوتغارت','فرانكفورت','فرايبورغ','هوفنهايم','ماينز','فيردر بريمن','فولفسبورغ','أوغسبورغ']},
+fr:{name:'الدوري الفرنسي',clubs:['باريس سان جيرمان','مارسيليا','موناكو','ليون','ليل','نيس','لانس','رين','نانت','تولوز','ستراسبورغ','مونبلييه']}
+};
+let club='',league='sa',mode='coach',page='home',money=65000000,played=0,wins=0,points=0,formation='4-3-3',style='متوازن',captain='الحارس',season=1,retired=false,day=1,restDays=0,customClub=false;
+let schedule=[],opponentIndex=0,leagueStats={},lastMatchHTML='',starterIds=[0,1,2,3,4,5,6,7,8,9,10],completedChallenges={},packs=0,coins=0,settings={difficulty:'متوسط',commentary:true,matchLength:'عادي',sound:true};
+let players=[
+['سالم العتيبي','GK',84,'🧔🏻','f2'],['راكان الحربي','RB',80,'👨🏻','f3'],['فهد الدوسري','CB',83,'🧔🏽','f4'],['ياسر القحطاني','CB',81,'👨🏾','f2'],['ماجد الشهري','LB',79,'👨🏻‍🦱','f3'],
+['ناصر المطيري','CDM',82,'🧔🏾','f4'],['عبدالله الغامدي','CM',84,'👨🏼','f2'],['تركي السبيعي','CM',81,'👨🏽‍🦱','f3'],['زياد المالكي','RW',86,'👨🏻‍🦰','f4'],['خالد الشمري','ST',88,'🧑🏽','f2'],['ريان العنزي','LW',85,'👨🏾‍🦱','f3'],
+['مشعل القحطاني','GK',76,'🧔🏻','f4'],['بدر السالم','CB',75,'👨🏽','f2'],['عمر اليامي','CM',77,'👨🏻','f3'],['حسين العمري','ST',78,'🧑🏾','f4'],
+['إبراهيم فلاته','RW',74,'👨🏽‍🦱','f2'],['صالح الزهراني','LB',73,'👨🏻','f3'],['منصور العبدالله','CDM',76,'🧔🏽','f4']
+];
+function initSeason(){
+ const teams=[...leagues[league].clubs];
+ if(customClub&&!teams.includes(club)) teams[teams.length-1]=club;
+ if(!teams.includes(club)) teams.push(club);
+ schedule=teams.filter(t=>t!==club).sort(()=>Math.random()-.5);
+ opponentIndex=0; leagueStats={};
+ teams.forEach(t=>leagueStats[t]={played:0,w:0,d:0,l:0,gf:0,ga:0,pts:0});
+ played=0;wins=0;points=0;restDays=0;day=1;
+}
+function nextOpponent(){return schedule.length?schedule[opponentIndex%schedule.length]:'خصم جديد';}
+function playerStrength(){
+ const starters=players.filter((p,i)=>starterIds.includes(i));
+ return starters.length?Math.round(starters.reduce((s,p)=>s+p[2],0)/starters.length):75;
+}
+function challengeState(){
+ return [
+  {id:'first',name:'أول انتصار',desc:'حقق فوزك الأول في المسيرة.',goal:1,progress:wins,reward:'باكج مبتدئ + 500 عملة'},
+  {id:'five',name:'خمس مباريات',desc:'أكمل 5 مباريات في الدوري.',goal:5,progress:played,reward:'باكج فضي + 1,000 عملة'},
+  {id:'points',name:'جامع النقاط',desc:'اجمع 10 نقاط في الدوري.',goal:10,progress:points,reward:'باكج ذهبي + 2,000 عملة'},
+  {id:'market',name:'صفقة جديدة',desc:'اشترِ لاعباً من سوق الانتقالات.',goal:1,progress:players.length>18?1:0,reward:'باكج خاص'}
+ ];
+}
+function claimChallenge(id){
+ const c=challengeState().find(x=>x.id===id);
+ if(!c||c.progress<c.goal||completedChallenges[id])return;
+ completedChallenges[id]=true;packs++;coins+=id==='first'?500:id==='five'?1000:id==='points'?2000:0;
+ alert('تم استلام الجائزة! حصلت على باكج وعملات.');render();
+}
+function openPack(){
+ if(packs<1){alert('أكمل التحديات لتحصل على باكجات.');return}
+ packs--;const pool=[['عبدالرحمن السهلي','ST',82,'🧑🏻','f2'],['فيصل العبدلي','CM',80,'👨🏽','f3'],['مروان الحربي','CB',83,'🧔🏾','f4'],['سعد المطيري','RW',85,'👨🏻','f2'],['أنس القحطاني','GK',81,'🧔🏻','f3']];
+ const p=pool[Math.floor(Math.random()*pool.length)];players.push(p);alert('مبروك! حصلت على '+p[0]+' بتقييم '+p[2]);render();
+}
+function renderClubs(){league=document.getElementById('league').value;let c=leagues[league].clubs;document.getElementById('clubcount').textContent=c.length+' نادياً متاحاً';document.getElementById('clubs').innerHTML=c.map((x,i)=>`<button class="club ${club===x?'active':''}" data-club="${x}"><div class="crest">${x[0]}</div><b>${x}</b><small>${leagues[league].name}</small></button>`).join('');document.querySelectorAll('.club').forEach(b=>b.onclick=()=>{club=b.dataset.club;renderClubs();document.getElementById('start').disabled=false})}
+document.getElementById('league').onchange=()=>{club='';document.getElementById('start').disabled=true;renderClubs()};
+document.getElementById('mode').onchange=()=>{let isCreate=document.getElementById('mode').value==='create';document.getElementById('customClubWrap').classList.toggle('hidden',!isCreate);document.getElementById('clubPickTitle').textContent=isCreate?'اختر الدوري لناديك الجديد':'اختر النادي';document.getElementById('start').disabled=false;};
+renderClubs();
+document.getElementById('start').onclick=()=>{mode=document.getElementById('mode').value;customClub=(mode==='create');if(mode==='create'){let n=document.getElementById('customClubName').value.trim();if(!n){alert('اكتب اسم ناديك أولاً');return}club=n;customClub=true;}if(!club){alert('اختر نادياً أولاً');return}document.getElementById('setup').classList.add('hidden');document.getElementById('game').classList.remove('hidden');document.getElementById('topclub').textContent=club;document.getElementById('sidename').textContent=club;document.getElementById('sidecrest').textContent=club[0];document.getElementById('sideleague').textContent=leagues[league].name;initSeason();render()};
+document.querySelectorAll('.nav button').forEach(b=>b.onclick=()=>{page=b.dataset.page;document.querySelectorAll('.nav button').forEach(x=>x.classList.toggle('active',x===b));render()});
+function head(k,t,s=''){return `<div class="titleline"><div><div class="kicker">${k}</div><h1>${t}</h1>${s?`<div class="sub">${s}</div>`:''}</div></div>`}
+function metric(a,b,c){return `<div class="metric"><label>${a}</label><strong>${b}</strong><small>${c}</small></div>`}
+function home(){return `${head('CLUB OVERVIEW','مركز قيادة النادي',`${club} · ${leagues[league].name}`)}<section class="hero"><div class="heroText"><div class="kicker">YOUR CLUB. YOUR RULES.</div><h1>مرحباً بك في<br>${club}</h1><p>ابدأ بناء مشروعك الكروي. طوّر الفريق، أدر الميزانية، ونافس على البطولات. كل قرار يصنع فارقاً في موسمك.</p><div class="heroActions"><button class="btn primary" onclick="go('prematch')">إلى المباراة القادمة</button><button class="btn" onclick="go('squad')">إدارة التشكيلة</button></div></div></section>
+<div class="metrics">${metric('قوة الفريق','83','تقييم التشكيلة')}${metric('الميزانية',(money/1000000).toFixed(1)+'M','ميزانية الانتقالات')}${metric('النقاط',points,'في الدوري')}${metric('المباريات',played,'تم لعبها')}</div>
+<div class="cols"><div><section class="panel"><div class="panelhead"><h2>المواجهة القادمة</h2><small>الجولة التالية · الدوري</small></div>${restDays>0?`<div class="restbox"><div><strong>يوم راحة ${4-restDays} من 3</strong><small>الفريق يستعيد جاهزيته قبل المباراة القادمة.</small></div><button class="btn primary" onclick="advanceDay()">اليوم التالي</button></div>`:`<div class="restbox"><div><strong>الفريق جاهز للمباراة</strong><small>يمكنك بدء المواجهة القادمة.</small></div><span class="tag good">جاهز</span></div>`}<div class="fixture"><div class="team"><b>🛡️</b>${club}<small>صاحب الأرض</small></div><div class="vs"><strong>VS</strong>20:00</div><div class="team"><b>⚽</b>${nextOpponent()}<small>الفريق الضيف</small></div></div><div class="actionrow"><button class="btn primary" ${restDays>0?'disabled':''} onclick="play(false)">محاكاة المباراة</button><button class="btn blue" ${restDays>0?'disabled':''} onclick="play(true)">مباراة تفاعلية</button></div></section>
+<section class="panel"><div class="panelhead"><h2>آخر أخبار النادي</h2><small>NEWS DESK</small></div><div class="listrow"><span>الإدارة تتوقع موسماً تنافسياً</span><span class="tag good">إدارة</span></div><div class="listrow"><span>الجهاز الفني يعلن جاهزية الفريق</span><span class="tag">الفريق</span></div></section></div>
+<div><section class="panel"><div class="panelhead"><h2>ترتيب مختصر</h2><small>TOP 5</small></div>${standings().slice(0,5).map((x,i)=>`<div class="listrow"><span>${i+1}. ${x.n}</span><b>${x.p} نقطة</b></div>`).join('')}<button class="btn" style="width:100%;margin-top:10px" onclick="go('table')">عرض الجدول الكامل</button></section></div></div>`}
+function go(p){page=p;document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===p));render()}
+function squad(){return `${head('FIRST TEAM','التشكيلة الأساسية','اختر بنفسك 11 لاعباً يبدأون المباراة') }<div class="panel"><div class="panelhead"><h2>خطة اللعب</h2><select class="field" style="width:auto;margin:0" onchange="formation=this.value;render()"><option ${formation==='4-3-3'?'selected':''}>4-3-3</option><option ${formation==='4-2-3-1'?'selected':''}>4-2-3-1</option><option ${formation==='3-5-2'?'selected':''}>3-5-2</option></select></div><div class="notice">التشكيلة الأساسية: ${starterIds.length} / 11 · اختر اللاعبين من القائمة أدناه.</div><div class="roster">${players.map((p,i)=>`<label class="starterpick"><input type="checkbox" ${starterIds.includes(i)?'checked':''} onchange="toggleStarter(${i},this.checked)"><div class="face ${p[4]||'f2'}">${p[3]||'⚽'}</div><div class="rosterinfo"><b>${p[0]}</b><small>${p[1]} · ${starterIds.includes(i)?'أساسي':'احتياطي'}</small><span class="rating">${p[2]} OVR</span></div></label>`).join('')}</div><div class="actionrow"><label class="sub">قائد الفريق</label><select class="field" style="width:auto;margin:0" onchange="captain=this.value"><option>الحارس</option><option>محور ارتكاز</option><option>وسط 1</option><option>المهاجم</option><option>الجناح الأيمن</option></select></div></div>`}
+function toggleStarter(i,on){if(on){if(starterIds.length>=11){alert('لا يمكن اختيار أكثر من 11 لاعباً أساسياً');return}starterIds.push(i)}else{if(starterIds.length<=1){alert('اختر لاعباً واحداً على الأقل');return}starterIds=starterIds.filter(x=>x!==i)}render()}
+function tactics(){return `${head('TACTICAL BOARD','غرفة التكتيك','حدد هوية فريقك داخل الملعب')}<div class="cols"><div class="panel"><div class="panelhead"><h2>أسلوب اللعب</h2></div><div class="tabs">${['هجومي','متوازن','دفاعي','استحواذ','مرتدات'].map(x=>`<button class="${style===x?'active':''}" onclick="style='${x}';render()">${x}</button>`).join('')}</div><div class="notice">الخطة الحالية: ${formation} · الأسلوب: ${style}<br>التغييرات تؤثر بشكل مبسط على نتائج المحاكاة.</div></div><div class="panel"><h2>إعدادات المباراة</h2><div class="listrow"><span>ضغط الفريق</span><b>متوسط</b></div><div class="listrow"><span>عرض اللعب</span><b>واسع</b></div><div class="listrow"><span>خط الدفاع</span><b>متقدم</b></div><div class="listrow"><span>الكابتن</span><b>${captain}</b></div></div></div>`}
+function matches(){
+ const rival=nextOpponent();
+ return `${head('MATCH CENTER','مركز المباريات','استعد للمواجهة القادمة وراجع تقرير آخر مباراة')}
+ <div class="panel">
+ ${restDays>0?`<div class="restbox"><div><strong>راحة الفريق: ${restDays} أيام متبقية</strong><small>مرّر الأيام حتى موعد المباراة.</small></div><button class="btn primary" onclick="advanceDay()">اليوم التالي</button></div>`:''}
+ <div class="fixture"><div class="team"><b>🛡️</b>${club}<small>صاحب الأرض</small></div><div class="vs"><strong>VS</strong>الجولة ${played+1}</div><div class="team"><b>⚽</b>${rival}<small>الفريق الضيف</small></div></div>
+ <div class="actionrow"><button class="btn primary" ${restDays>0?'disabled':''} onclick="go('prematch')">قائمة ما قبل المباراة</button><button class="btn" onclick="go('squad')">إدارة التشكيلة</button></div>
+ </div>
+ ${lastMatchHTML||`<div class="panel"><h3>لا توجد نتائج حتى الآن</h3><p class="sub">ابدأ أول مباراة لتظهر هنا نتيجة المباراة وتقريرها.</p></div>`}`;
+}
+function prematch(){
+ return `${head('MATCH PREPARATION','الاستعداد للمباراة','راجع تشكيلتك وخطتك قبل صافرة البداية')}
+ <div class="panel"><div class="fixture"><div class="team"><b>🛡️</b>${club}<small>الفريق المضيف</small></div><div class="vs"><strong>VS</strong>الجولة ${played+1}</div><div class="team"><b>⚽</b>${nextOpponent()}<small>الفريق الضيف</small></div></div>
+ <div class="metrics">${metric('قوة الأساسيين',playerStrength(),'حسب اختيارك')}${metric('الأساسيون',starterIds.length+'/11','راجع التشكيلة')}${metric('الراحة',restDays+' يوم','قبل المباراة')}</div>
+ <div class="panelhead"><h2>خيارات ما قبل المباراة</h2><small>LINEUP & TACTICS</small></div>
+ <div class="actionrow"><button class="btn" onclick="go('squad')">اختيار التشكيلة</button><button class="btn" onclick="go('tactics')">التكتيكات</button></div>
+ <div class="actionrow"><button class="btn primary" ${restDays>0||starterIds.length!==11?'disabled':''} onclick="play(false)">محاكاة سريعة</button><button class="btn blue" ${restDays>0||starterIds.length!==11?'disabled':''} onclick="play(true)">بدء المباراة</button></div>
+ ${starterIds.length!==11?'<div class="notice">يجب اختيار 11 لاعباً أساسياً قبل بدء المباراة.</div>':''}
+ </div>
+ ${lastMatchHTML||''}`;
+}
+function advanceDay(){if(restDays>0){restDays--;day++;render()} }
+function play(interactive){
+ if(restDays>0){alert('الفريق في فترة راحة. مرّر الأيام أولاً.');return}
+ if(starterIds.length!==11){alert('اختر 11 لاعباً أساسياً من صفحة التشكيلة.');go('squad');return}
+ let rival=nextOpponent(), my=playerStrength(), opp=78+Math.floor(Math.random()*13);
+ let difficulty=settings.difficulty==='سهل'?-5:settings.difficulty==='صعب'?5:0;
+ let formBonus=style==='هجومي'?2:style==='دفاعي'?0:1;
+ let diff=Math.round((my+formBonus-opp-difficulty)/7);
+ let a=Math.max(0,Math.min(5,Math.round(1.35+diff*.45+Math.random()*2.3)));
+ let b=Math.max(0,Math.min(5,Math.round(1.25-diff*.35+Math.random()*2.2)));
+ if(a===b&&Math.random()<.18)a++;
+ played++;restDays=3;day++;
+ let s=leagueStats[club]||(leagueStats[club]={played:0,w:0,d:0,l:0,gf:0,ga:0,pts:0});
+ let r=leagueStats[rival]||(leagueStats[rival]={played:0,w:0,d:0,l:0,gf:0,ga:0,pts:0});
+ s.played++;r.played++;s.gf+=a;s.ga+=b;r.gf+=b;r.ga+=a;
+ let outcome=a>b?'فوز مستحق':a===b?'تعادل':'انتهت بخسارة';
+ if(a>b){wins++;points+=3;s.w++;s.pts+=3;r.l++}else if(a===b){points++;s.d++;r.d++;s.pts++;r.pts++}else{s.l++;r.w++;r.pts+=3}
+ opponentIndex++;
+ let ev=[`الدقيقة 12: ${club} يبدأ الضغط`,`الدقيقة 34: فرصة خطيرة للفريقين`,`الدقيقة 58: ${style==='هجومي'?'زيادة الضغط الهجومي':'تنظيم وسط الملعب'}`,`الدقيقة 77: حسم المواجهة في الدقائق الأخيرة}`,`نهاية المباراة: ${club} ${a} - ${b} ${rival}`];
+ lastMatchHTML=`<div class="panel matchbox"><div class="kicker">${interactive?'MATCH DAY':'QUICK SIMULATION'}</div><div class="sub">تقرير المباراة · الجولة ${played}</div><div class="fixture"><div class="team"><b>🛡️</b>${club}</div><div class="score">${a} : ${b}</div><div class="team"><b>⚽</b>${rival}</div></div><h3>${outcome}</h3><div class="matchlog">${ev.map(e=>`<div>${e}</div>`).join('')}</div><div class="metrics">${metric('الأهداف المسجلة',a,'فريقك')}${metric('الأهداف المستقبلة',b,'الخصم')}${metric('نقاط المباراة',a>b?3:a===b?1:0,'الدوري')}</div><div class="notice">${interactive?'هذا الوضع يعرض تقريراً وأحداثاً نصية؛ التحكم المباشر باللاعبين غير متاح بعد.':'تم احتساب نتيجة المحاكاة اعتماداً على قوة الأساسيين والتكتيك والصعوبة.'}</div><div class="restbox"><div><strong>فترة راحة: 3 أيام</strong><small>يمكنك متابعة الأيام قبل المباراة القادمة.</small></div><button class="btn primary" onclick="go('matches')">العودة لمركز المباريات</button></div></div>`;
+ page='matches';render();
+}
+function standings(){
+ let teams=[...leagues[league].clubs];if(customClub&&!teams.includes(club))teams[teams.length-1]=club;
+ return teams.map(n=>{let s=leagueStats[n]||{played:0,w:0,d:0,l:0,gf:0,ga:0,pts:0};return {n,p:s.pts,w:s.w,played:s.played,gf:s.gf,ga:s.ga,diff:s.gf-s.ga}}).sort((a,b)=>b.p-a.p||b.diff-a.diff||b.gf-a.gf);
+}
+function table(){return `${head('LEAGUE TABLE','جدول الدوري','الترتيب الحالي للموسم')}<div class="panel"><table class="table"><thead><tr><th>#</th><th>النادي</th><th>لعب</th><th>فاز</th><th>له</th><th>عليه</th><th>نقاط</th></tr></thead><tbody>${standings().map((x,i)=>`<tr><td>${i+1}</td><td>${x.n}${x.n===club?' ◀':''}</td><td>${x.played}</td><td>${x.w}</td><td>${x.gf}</td><td>${x.ga}</td><td><b>${x.p}</b></td></tr>`).join('')}</tbody></table></div><div class="notice">جدولك يبدأ من الصفر، وكل مباراة تُحدّث إحصائيات الفريقين. هذا الإصدار يولّد خصوماً بالتتابع دون إعادة نفس الخصم مباشرة؛ جدول موسم ذهاب وإياب كامل قيد التطوير.</div>`}
+function transfers(){let market=[['إياد الشمري','ST',84,22000000,'🇸🇦'],['دانيال كروز','CAM',86,28000000,'🇪🇸'],['ريان منصور','CB',82,17000000,'🇸🇦'],['لوكا فيرّاتي','GK',83,19000000,'🇮🇹'],['آدم ناصر','RW',85,25000000,'🇸🇦'],['كريم بن يوسف','CM',84,21000000,'🇲🇦'],['ماركوس سيلفا','LB',81,15000000,'🇧🇷'],['جوليان روخاس','LW',87,32000000,'🇦🇷']];return `${head('TRANSFER MARKET','سوق الانتقالات','أسماء لاعبين وتقييمات ومراكز وأسعار واضحة')}<div class="playergrid">${market.map(p=>`<div class="player"><span class="position">${p[1]} · ${p[4]}</span><div class="ovr">${p[2]}</div><b>${p[0]}</b><small>${(p[3]/1000000)}M €</small><button class="btn primary" style="margin-top:12px;width:100%" onclick="buy('${p[0]}','${p[1]}',${p[2]},${p[3]})">شراء اللاعب</button></div>`).join('')}</div><div class="notice">الميزانية الحالية: ${(money/1000000).toFixed(1)}M €</div>`}
+function buy(n,pos,r,c){if(money<c){alert('الميزانية لا تكفي');return}money-=c;players.push([n,pos,r,'⚽','f2']);alert('تمت إضافة '+n+' إلى قائمة الفريق. اختره أساسياً من صفحة التشكيلة.');render()}
+function clubpage(){return `${head('CLUB MANAGEMENT','إدارة النادي','استثمر في البنية التحتية وارفع قيمة مشروعك')}<div class="metrics">${metric('قيمة النادي','180M €','تقدير افتراضي')}${metric('الميزانية',(money/1e6).toFixed(1)+'M €','المتاح')}${metric('الملعب','42,000','السعة')}${metric('الأكاديمية','المستوى 2','تطوير الشباب')}</div><div class="cols"><div class="panel"><h2>مشاريع النادي</h2><div class="listrow"><span>تطوير أكاديمية الشباب</span><button class="btn" onclick="invest(8000000,'تطوير الأكاديمية')">8M €</button></div><div class="listrow"><span>تطوير مرافق التدريب</span><button class="btn" onclick="invest(12000000,'مرافق التدريب')">12M €</button></div><div class="listrow"><span>استثمار في النادي</span><button class="btn" onclick="invest(5000000,'مشروع النادي')">5M €</button></div></div><div class="panel"><h2>ملف النادي</h2><div class="listrow"><span>المدير الفني</span><b>${mode==='coach'?'أنت':'المدرب الحالي'}</b></div><div class="listrow"><span>الهدف</span><b>المنافسة على اللقب</b></div><div class="listrow"><span>الموسم</span><b>2026 / 2027</b></div></div></div>`}
+function invest(cost,n){if(money<cost){alert('الميزانية لا تكفي');return}money-=cost;alert('تم تمويل '+n);render()}
+function challenges(){return `${head('OBJECTIVES & REWARDS','التحديات والجوائز','أكمل الأهداف لتحصل على باكجات خاصة وعملات')}<div class="metrics">${metric('الباكجات المتاحة',packs,'افتحها للحصول على لاعب')}${metric('العملات',coins,'مكافآت التحديات')}${metric('التحديات المكتملة',Object.values(completedChallenges).filter(Boolean).length,'من 4 تحديات')}</div><div class="panel"><div class="panelhead"><h2>التحديات</h2><small>DAILY & CAREER OBJECTIVES</small></div>${challengeState().map(c=>`<div class="challenge ${completedChallenges[c.id]?'done':''}"><b>${c.name}</b><p class="sub">${c.desc}</p><div class="listrow"><span>التقدم: ${Math.min(c.progress,c.goal)} / ${c.goal}</span><span class="reward">${c.reward}</span></div><button class="btn ${c.progress>=c.goal&&!completedChallenges[c.id]?'primary':''}" ${c.progress<c.goal||completedChallenges[c.id]?'disabled':''} onclick="claimChallenge('${c.id}')">${completedChallenges[c.id]?'تم الاستلام':'استلام الجائزة'}</button></div>`).join('')}</div><div class="panel"><div class="panelhead"><h2>مركز الباكجات</h2><small>PACK OPENING</small></div><div class="playergrid"><div class="player"><div class="ovr">🎁</div><b>باكج مكافآت التحديات</b><small>لاعب عشوائي بتقييم متنوع</small><button class="btn primary" style="width:100%;margin-top:12px" onclick="openPack()" ${packs<1?'disabled':''}>فتح باكج (${packs})</button></div></div><p class="sub">الباكجات تُكتسب من إنجاز التحديات فقط في هذا الإصدار.</p></div>`}
+function settingsPage(){return `${head('GAME SETTINGS','الإعدادات','تحكم بتجربة المسيرة والمحاكاة')}<div class="panel"><div class="settingsgrid"><div><label class="sub">مستوى الصعوبة</label><select class="field" onchange="settings.difficulty=this.value"><option ${settings.difficulty==='سهل'?'selected':''}>سهل</option><option ${settings.difficulty==='متوسط'?'selected':''}>متوسط</option><option ${settings.difficulty==='صعب'?'selected':''}>صعب</option></select></div><div><label class="sub">طول المباراة</label><select class="field" onchange="settings.matchLength=this.value"><option>قصير</option><option selected>عادي</option><option>طويل</option></select></div><div><label class="sub">التعليق النصي</label><select class="field" onchange="settings.commentary=this.value==='مفعل'"><option>مفعل</option><option>متوقف</option></select></div><div><label class="sub">المؤثرات الصوتية</label><select class="field" onchange="settings.sound=this.value==='مفعل'"><option>مفعل</option><option>متوقف</option></select></div></div><div class="actionrow"><button class="btn primary" onclick="alert('تم تطبيق الإعدادات')">حفظ الإعدادات</button><button class="btn" onclick="if(confirm('إعادة ضبط إعدادات اللعبة؟')){settings={difficulty:'متوسط',commentary:true,matchLength:'عادي',sound:true};render()}">استعادة الافتراضي</button></div></div><div class="notice">الإعدادات تحفظ أثناء بقاء الصفحة مفتوحة فقط. لا يوجد حفظ دائم أو مزامنة سحابية في هذه النسخة.</div>`}
+function retireNow(){if(confirm("هل تريد إنهاء مسيرتك كلاعب والانتقال إلى التدريب؟")){retired=true;mode="coach";render()}}
+function career(){return `${head('MY CAREER','مسيرتي','رحلتك في عالم كرة القدم')}<div class="panel"><div class="metrics">${metric('المهنة',mode==='coach'?'مدرب':'لاعب','المسار الحالي')}${metric('الموسم',season,'الموسم الحالي')}${metric('الانتصارات',wins,'في المسيرة')}${metric('الاعتزال',retired?'تم':'لم يحن بعد','حالة المسيرة')}</div>${mode==='player'&&!retired?'<button class="btn primary" onclick="retireNow()">الاعتزال والتحول إلى مدرب</button>':''}<div class="notice">تقدم المسيرة محفوظ أثناء بقاء الصفحة مفتوحة. حفظ السحابة والذكاء الاصطناعي المتصل غير متاحين في هذه النسخة المستقلة.</div><div class="actionrow"><button class="btn" onclick="season++;played=0;points=0;wins=0;render()">بدء موسم جديد</button><button class="btn" onclick="location.reload()">مسيرة جديدة</button></div></div>`}
+function renderTop(){document.getElementById('topclub').textContent=club+' · '+points+' نقطة'}
+function render(){let c={home,squad,tactics,matches,prematch,table,transfers,club:clubpage,career,challenges,settings:settingsPage};document.getElementById('content').innerHTML=(c[page]||home)();renderTop()}
+</script></body></html>
